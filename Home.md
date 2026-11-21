@@ -1,1 +1,2 @@
-Welcome to the NETQBOT wiki!
+欢迎来到NETQQBOT的Wiki页面，在这个页面，你可以看到本框架大部分API的介绍即作用
+本页作为开头，你可以点击右边去查看你想看的东西
